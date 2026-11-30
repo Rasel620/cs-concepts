@@ -1,1 +1,41 @@
-aW1wb3J0IHsgU1VCSkVDVFMsIEVYQU1fUVMsIGJ5SWQgfSBmcm9tICcuL2RhdGEnOwoKLy8gU2VhcmNoIGluZGV4IG92ZXIgZXZlcnkgY29uY2VwdCwgcGx1cyB0aGUgZXhhbSBxdWVzdGlvbnMgbWFwcGVkIHRvIHRoZWlyCi8vIGNoYXB0ZXJzIOKAlCBzYW1lIGNvdmVyYWdlIGFzIHRoZSBvcmlnaW5hbCBzaXRlJ3Mgc2VhcmNoLgpleHBvcnQgY29uc3QgSU5ERVggPSBbXTsKClNVQkpFQ1RTLmZvckVhY2goKHMpID0+CiAgcy5jaGFwdGVycy5mb3JFYWNoKChjaCkgPT4KICAgIGNoLmNvbmNlcHRzLmZvckVhY2goKGMpID0+IHsKICAgICAgSU5ERVgucHVzaCh7CiAgICAgICAgczogcy5pZCwKICAgICAgICBjaDogY2guaWQsCiAgICAgICAgc3Viajogcy5uYW1lLAogICAgICAgIGNoYXA6IGNoLnRpdGxlLAogICAgICAgIHQ6IGMudCwKICAgICAgICB0ZXh0OiAoYy50ICsgJyAnICsgYy5ibiArICcgJyArIGNoLnRpdGxlICsgJyAnICsgcy5uYW1lICsgJyAnICsgYy5kZWYpLnRvTG93ZXJDYXNlKCksCiAgICAgIH0pOwogICAgfSkKICApCik7CgpFWEFNX1FTLmZvckVhY2goKHEpID0+IHsKICBjb25zdCBzID0gYnlJZChxLnMpOwogIGlmICghcykgcmV0dXJuOwogIGNvbnN0IGNoID0gcy5jaGFwdGVycy5maW5kKChjKSA9PiBjLmlkID09PSBxLmNoKTsKICBpZiAoIWNoKSByZXR1cm47CiAgSU5ERVgucHVzaCh7CiAgICBzOiBxLnMsCiAgICBjaDogcS5jaCwKICAgIHN1Ymo6IHMubmFtZSwKICAgIGNoYXA6IGNoLnRpdGxlLAogICAgdDogKHEucSB8fCAnJykucmVwbGFjZSgvXkNvbWJpbmVkIEJhbmsgMjAyNjpccyovLCAnJyksCiAgICB0ZXh0OiAoJ2V4YW0gcXVlc3Rpb24gcmVjcnVpdG1lbnQgdGVzdCAyMDI2ICcgKyBxLnEgKyAnICcgKyBjaC50aXRsZSArICcgJyArIHMubmFtZSkudG9Mb3dlckNhc2UoKSwKICB9KTsKfSk7CgpleHBvcnQgZnVuY3Rpb24gc2VhcmNoSW5kZXgocXVlcnkpIHsKICBjb25zdCBxID0gcXVlcnkudHJpbSgpLnRvTG93ZXJDYXNlKCk7CiAgaWYgKHEubGVuZ3RoIDwgMikgcmV0dXJuIG51bGw7CiAgcmV0dXJuIElOREVYLmZpbHRlcigoaSkgPT4gaS50ZXh0LmluY2x1ZGVzKHEpKS5zbGljZSgwLCAxMCk7Cn0K
+import { SUBJECTS, EXAM_QS, byId } from './data';
+
+// Search index over every concept, plus the exam questions mapped to their
+// chapters — same coverage as the original site's search.
+export const INDEX = [];
+
+SUBJECTS.forEach((s) =>
+  s.chapters.forEach((ch) =>
+    ch.concepts.forEach((c) => {
+      INDEX.push({
+        s: s.id,
+        ch: ch.id,
+        subj: s.name,
+        chap: ch.title,
+        t: c.t,
+        text: (c.t + ' ' + c.bn + ' ' + ch.title + ' ' + s.name + ' ' + c.def).toLowerCase(),
+      });
+    })
+  )
+);
+
+EXAM_QS.forEach((q) => {
+  const s = byId(q.s);
+  if (!s) return;
+  const ch = s.chapters.find((c) => c.id === q.ch);
+  if (!ch) return;
+  INDEX.push({
+    s: q.s,
+    ch: q.ch,
+    subj: s.name,
+    chap: ch.title,
+    t: (q.q || '').replace(/^Combined Bank 2026:\s*/, ''),
+    text: ('exam question recruitment test 2026 ' + q.q + ' ' + ch.title + ' ' + s.name).toLowerCase(),
+  });
+});
+
+export function searchIndex(query) {
+  const q = query.trim().toLowerCase();
+  if (q.length < 2) return null;
+  return INDEX.filter((i) => i.text.includes(q)).slice(0, 10);
+}
