@@ -1,1 +1,95 @@
-aW1wb3J0IHsgdXNlQ2FsbGJhY2ssIHVzZUVmZmVjdCwgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7IGJ5SWQgfSBmcm9tICcuL2RhdGEnOwppbXBvcnQgVG9wQmFyIGZyb20gJy4vY29tcG9uZW50cy9Ub3BCYXInOwppbXBvcnQgU2lkZWJhciBmcm9tICcuL2NvbXBvbmVudHMvU2lkZWJhcic7CmltcG9ydCBIb21lIGZyb20gJy4vY29tcG9uZW50cy9Ib21lJzsKaW1wb3J0IFN1YmplY3RQYWdlIGZyb20gJy4vY29tcG9uZW50cy9TdWJqZWN0UGFnZSc7CgpmdW5jdGlvbiBwYXJzZUhhc2gocmF3KSB7CiAgY29uc3QgaCA9IChyYXcgfHwgJycpLnJlcGxhY2UoL14jXC8/LywgJycpOwogIGNvbnN0IHBhcnRzID0gaC5zcGxpdCgnLycpLmZpbHRlcihCb29sZWFuKTsKICBpZiAocGFydHNbMF0gPT09ICdzJyAmJiBwYXJ0c1sxXSkgcmV0dXJuIHsgc2lkOiBwYXJ0c1sxXSwgY2hpZDogcGFydHNbMl0gfHwgbnVsbCB9OwogIHJldHVybiB7IHNpZDogbnVsbCwgY2hpZDogbnVsbCB9Owp9CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBBcHAoKSB7CiAgY29uc3QgW3JvdXRlLCBzZXRSb3V0ZV0gPSB1c2VTdGF0ZSgoKSA9PiBwYXJzZUhhc2god2luZG93LmxvY2F0aW9uLmhhc2gpKTsKICBjb25zdCBbb3BlblN1YmplY3RzLCBzZXRPcGVuU3ViamVjdHNdID0gdXNlU3RhdGUoKCkgPT4gbmV3IFNldCgpKTsKICBjb25zdCBbZHJhd2VyT3Blbiwgc2V0RHJhd2VyT3Blbl0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIC8vIE5hdmlnYXRpb24gcmVuZGVycyB0aGUgdGFyZ2V0IHZpZXcgZGlyZWN0bHkgaW4gSlMgYW5kIGtlZXBzIHRoZSBoYXNoIGluCiAgLy8gc3luYyDigJQgYSBwbGFpbiAiIy8uLi4iIGFuY2hvciB0YXAgY2FuIHNpbGVudGx5IGRvIG5vdGhpbmcgaW4gc29tZSBwaG9uZQogIC8vIHdlYnZpZXdzLCB3aGljaCBpcyB3aHkgdGhlIG9yaWdpbmFsIHNpdGUgbmF2aWdhdGVkIHRoaXMgd2F5IHRvby4KICBjb25zdCBuYXZpZ2F0ZVRvID0gdXNlQ2FsbGJhY2soKGhhc2gpID0+IHsKICAgIHRyeSB7CiAgICAgIGlmICh3aW5kb3cubG9jYXRpb24uaGFzaCAhPT0gaGFzaCkgd2luZG93LmxvY2F0aW9uLmhhc2ggPSBoYXNoOwogICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgIC8qIGlnbm9yZSAqLwogICAgfQogICAgc2V0Um91dGUocGFyc2VIYXNoKGhhc2gpKTsKICAgIHNldERyYXdlck9wZW4oZmFsc2UpOwogIH0sIFtdKTsKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGNvbnN0IG9uSGFzaCA9ICgpID0+IHNldFJvdXRlKHBhcnNlSGFzaCh3aW5kb3cubG9jYXRpb24uaGFzaCkpOwogICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ2hhc2hjaGFuZ2UnLCBvbkhhc2gpOwogICAgcmV0dXJuICgpID0+IHdpbmRvdy5yZW1vdmVFdmVudExpc3RlbmVyKCdoYXNoY2hhbmdlJywgb25IYXNoKTsKICB9LCBbXSk7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIXJvdXRlLnNpZCkgd2luZG93LnNjcm9sbFRvKDAsIDApOwogIH0sIFtyb3V0ZS5zaWRdKTsKCiAgY29uc3QgdG9nZ2xlU3ViamVjdCA9IHVzZUNhbGxiYWNrKChpZCkgPT4gewogICAgc2V0T3BlblN1YmplY3RzKChwcmV2KSA9PiB7CiAgICAgIGNvbnN0IG5leHQgPSBuZXcgU2V0KHByZXYpOwogICAgICBpZiAobmV4dC5oYXMoaWQpKSBuZXh0LmRlbGV0ZShpZCk7CiAgICAgIGVsc2UgbmV4dC5hZGQoaWQpOwogICAgICByZXR1cm4gbmV4dDsKICAgIH0pOwogIH0sIFtdKTsKCiAgY29uc3Qgc3ViamVjdCA9IHJvdXRlLnNpZCA/IGJ5SWQocm91dGUuc2lkKSA6IG51bGw7CiAgY29uc3QgY2hhcHRlciA9IHN1YmplY3QKICAgID8gc3ViamVjdC5jaGFwdGVycy5maW5kKChjKSA9PiBjLmlkID09PSByb3V0ZS5jaGlkKSB8fCBzdWJqZWN0LmNoYXB0ZXJzWzBdCiAgICA6IG51bGw7CgogIC8vIFRoZSBhY3RpdmUgc3ViamVjdCBpcyBhbHdheXMgZXhwYW5kZWQgaW4gdGhlIHRyZWUuCiAgY29uc3QgZWZmZWN0aXZlT3BlbiA9IG5ldyBTZXQob3BlblN1YmplY3RzKTsKICBpZiAoc3ViamVjdCkgZWZmZWN0aXZlT3Blbi5hZGQoc3ViamVjdC5pZCk7CgogIHJldHVybiAoCiAgICA8PgogICAgICA8VG9wQmFyIG9uTWVudT17KCkgPT4gc2V0RHJhd2VyT3BlbigobykgPT4gIW8pfSBvbk5hdmlnYXRlPXtuYXZpZ2F0ZVRvfSAvPgogICAgICA8ZGl2CiAgICAgICAgY2xhc3NOYW1lPXtgYmFja2Ryb3Ake2RyYXdlck9wZW4gPyAnIHNob3cnIDogJyd9YH0KICAgICAgICBpZD0iYmFja2Ryb3AiCiAgICAgICAgb25DbGljaz17KCkgPT4gc2V0RHJhd2VyT3BlbihmYWxzZSl9CiAgICAgID48L2Rpdj4KICAgICAgPGRpdiBjbGFzc05hbWU9ImxheW91dCI+CiAgICAgICAgPFNpZGViYXIKICAgICAgICAgIGFjdGl2ZVNpZD17c3ViamVjdCA/IHN1YmplY3QuaWQgOiBudWxsfQogICAgICAgICAgYWN0aXZlQ2hpZD17Y2hhcHRlciA/IGNoYXB0ZXIuaWQgOiBudWxsfQogICAgICAgICAgb3BlblN1YmplY3RzPXtlZmZlY3RpdmVPcGVufQogICAgICAgICAgb25Ub2dnbGVTdWJqZWN0PXt0b2dnbGVTdWJqZWN0fQogICAgICAgICAgb25OYXZpZ2F0ZT17bmF2aWdhdGVUb30KICAgICAgICAgIGRyYXdlck9wZW49e2RyYXdlck9wZW59CiAgICAgICAgLz4KICAgICAgICA8bWFpbiBpZD0ibWFpbiI+CiAgICAgICAgICB7c3ViamVjdCAmJiBjaGFwdGVyID8gKAogICAgICAgICAgICA8U3ViamVjdFBhZ2Ugc3ViamVjdD17c3ViamVjdH0gY2hhcHRlcj17Y2hhcHRlcn0gb25OYXZpZ2F0ZT17bmF2aWdhdGVUb30gLz4KICAgICAgICAgICkgOiAoCiAgICAgICAgICAgIDxIb21lIG9uTmF2aWdhdGU9e25hdmlnYXRlVG99IC8+CiAgICAgICAgICApfQogICAgICAgIDwvbWFpbj4KICAgICAgPC9kaXY+CiAgICAgIDxmb290ZXI+CiAgICAgICAgPGRpdj4KICAgICAgICAgIENTIENvbmNlcHRzIOKAlCBBc3Npc3RhbnQgUHJvZ3JhbW1lciAvIElUIGpvYiBwcmVwYXJhdGlvbi3gpo/gprAg4Kac4Kao4KeN4KavIGNvcmUgQ1NFIHN1YmplY3Qt4KaP4KawCiAgICAgICAgICDgpqzgpr/gprjgp43gpqTgpr7gprDgpr/gpqQgQmFuZ2xhIG5vdGUuIOCmquCnjeCmsOCmpOCmv+Cmn+CmvyBjb25jZXB0LeCmjyBFbmdsaXNoIGRlZmluaXRpb24sIOCmrOCmv+CmuOCnjeCmpOCmvuCmsOCmv+CmpCDgpqzgp43gpq/gpr7gppbgp43gpq/gpr4sIGV4YW1wbGUsCiAgICAgICAgICB0YWJsZS9kaWFncmFtIOCmj+CmrOCmgiBKb2IgRXhhbSBGb2N1cyDgpqbgp4fgppPgpq/gprzgpr4g4KaG4Kab4KeH4KWkCiAgICAgICAgPC9kaXY+CiAgICAgIDwvZm9vdGVyPgogICAgPC8+CiAgKTsKfQo=
+import { useCallback, useEffect, useState } from 'react';
+import { byId } from './data';
+import TopBar from './components/TopBar';
+import Sidebar from './components/Sidebar';
+import Home from './components/Home';
+import SubjectPage from './components/SubjectPage';
+
+function parseHash(raw) {
+  const h = (raw || '').replace(/^#\/?/, '');
+  const parts = h.split('/').filter(Boolean);
+  if (parts[0] === 's' && parts[1]) return { sid: parts[1], chid: parts[2] || null };
+  return { sid: null, chid: null };
+}
+
+export default function App() {
+  const [route, setRoute] = useState(() => parseHash(window.location.hash));
+  const [openSubjects, setOpenSubjects] = useState(() => new Set());
+  const [drawerOpen, setDrawerOpen] = useState(false);
+
+  // Navigation renders the target view directly in JS and keeps the hash in
+  // sync — a plain "#/..." anchor tap can silently do nothing in some phone
+  // webviews, which is why the original site navigated this way too.
+  const navigateTo = useCallback((hash) => {
+    try {
+      if (window.location.hash !== hash) window.location.hash = hash;
+    } catch (err) {
+      /* ignore */
+    }
+    setRoute(parseHash(hash));
+    setDrawerOpen(false);
+  }, []);
+
+  useEffect(() => {
+    const onHash = () => setRoute(parseHash(window.location.hash));
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
+
+  useEffect(() => {
+    if (!route.sid) window.scrollTo(0, 0);
+  }, [route.sid]);
+
+  const toggleSubject = useCallback((id) => {
+    setOpenSubjects((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  }, []);
+
+  const subject = route.sid ? byId(route.sid) : null;
+  const chapter = subject
+    ? subject.chapters.find((c) => c.id === route.chid) || subject.chapters[0]
+    : null;
+
+  // The active subject is always expanded in the tree.
+  const effectiveOpen = new Set(openSubjects);
+  if (subject) effectiveOpen.add(subject.id);
+
+  return (
+    <>
+      <TopBar onMenu={() => setDrawerOpen((o) => !o)} onNavigate={navigateTo} />
+      <div
+        className={`backdrop${drawerOpen ? ' show' : ''}`}
+        id="backdrop"
+        onClick={() => setDrawerOpen(false)}
+      ></div>
+      <div className="layout">
+        <Sidebar
+          activeSid={subject ? subject.id : null}
+          activeChid={chapter ? chapter.id : null}
+          openSubjects={effectiveOpen}
+          onToggleSubject={toggleSubject}
+          onNavigate={navigateTo}
+          drawerOpen={drawerOpen}
+        />
+        <main id="main">
+          {subject && chapter ? (
+            <SubjectPage subject={subject} chapter={chapter} onNavigate={navigateTo} />
+          ) : (
+            <Home onNavigate={navigateTo} />
+          )}
+        </main>
+      </div>
+      <footer>
+        <div>
+          CS Concepts — Assistant Programmer / IT job preparation-এর জন্য core CSE subject-এর
+          বিস্তারিত Bangla note. প্রতিটি concept-এ English definition, বিস্তারিত ব্যাখ্যা, example,
+          table/diagram এবং Job Exam Focus দেওয়া আছে।
+        </div>
+      </footer>
+    </>
+  );
+}
