@@ -43,7 +43,11 @@ export default function TopBar({ onMenu, onNavigate }) {
             onNavigate('#/');
           }}
         >
-          <span className="brand-mark">CS</span>
+          <img
+            className="brand-mark"
+            src={`${import.meta.env.BASE_URL}logo.svg`}
+            alt="CS Concepts logo"
+          />
           <span>
             <b>CS Concepts</b>
             <span>Assistant Programmer · Job Preparation</span>
