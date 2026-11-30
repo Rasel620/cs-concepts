@@ -85,9 +85,8 @@ export default function App() {
       </div>
       <footer>
         <div>
-          CS Concepts — Assistant Programmer / IT job preparation-এর জন্য core CSE subject-এর
-          বিস্তারিত Bangla note. প্রতিটি concept-এ English definition, বিস্তারিত ব্যাখ্যা, example,
-          table/diagram এবং Job Exam Focus দেওয়া আছে।
+          CS Concepts — চাকরির প্রস্তুতির জন্য বাংলায় সাজানো CSE নোট। সহজ ব্যাখ্যা, বাস্তব
+          উদাহরণ আর diagram — পড়লেই concept পরিষ্কার।
         </div>
       </footer>
     </>
