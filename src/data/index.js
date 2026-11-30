@@ -1,1 +1,12 @@
-aW1wb3J0IHN1YmplY3RzIGZyb20gJy4vc3ViamVjdHMuanNvbic7CmltcG9ydCBleGFtUXMgZnJvbSAnLi9leGFtUXMuanNvbic7CmltcG9ydCBjaGFwdGVyUWEgZnJvbSAnLi9jaGFwdGVyUWEuanNvbic7CgpleHBvcnQgY29uc3QgU1VCSkVDVFMgPSBzdWJqZWN0czsKZXhwb3J0IGNvbnN0IEVYQU1fUVMgPSBleGFtUXM7CmV4cG9ydCBjb25zdCBDSEFQVEVSX1FBID0gY2hhcHRlclFhOwoKZXhwb3J0IGNvbnN0IGJ5SWQgPSAoaWQpID0+IFNVQkpFQ1RTLmZpbmQoKHMpID0+IHMuaWQgPT09IGlkKTsKZXhwb3J0IGNvbnN0IGNoYXBDb3VudCA9IChzKSA9PiBzLmNoYXB0ZXJzLmxlbmd0aDsKZXhwb3J0IGNvbnN0IGNvbmNlcHRDb3VudCA9IChzKSA9PgogIHMuY2hhcHRlcnMucmVkdWNlKChhLCBjKSA9PiBhICsgYy5jb25jZXB0cy5sZW5ndGgsIDApOwo=
+import subjects from './subjects.js';
+import examQs from './examQs.json';
+import chapterQa from './chapterQa.js';
+
+export const SUBJECTS = subjects;
+export const EXAM_QS = examQs;
+export const CHAPTER_QA = chapterQa;
+
+export const byId = (id) => SUBJECTS.find((s) => s.id === id);
+export const chapCount = (s) => s.chapters.length;
+export const conceptCount = (s) =>
+  s.chapters.reduce((a, c) => a + c.concepts.length, 0);
