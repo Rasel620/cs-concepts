@@ -1,1 +1,74 @@
-aW1wb3J0IHsgU1VCSkVDVFMgfSBmcm9tICcuLi9kYXRhJzsKCi8vIFBERi1zdHlsZSBleHBhbmRhYmxlIHRyZWU6IHN1YmplY3RzIGV4cGFuZC9jb2xsYXBzZSwgY2hhcHRlcnMgYXJlIGxpc3RlZAovLyB1bmRlcm5lYXRoLCBhbmQgdGFwcGluZyBhIGNoYXB0ZXIgb3BlbnMgaXQgZGlyZWN0bHkuCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIFNpZGViYXIoewogIGFjdGl2ZVNpZCwKICBhY3RpdmVDaGlkLAogIG9wZW5TdWJqZWN0cywKICBvblRvZ2dsZVN1YmplY3QsCiAgb25OYXZpZ2F0ZSwKICBkcmF3ZXJPcGVuLAp9KSB7CiAgY29uc3QgbGluayA9IChlLCBocmVmKSA9PiB7CiAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICBvbk5hdmlnYXRlKGhyZWYpOwogIH07CgogIHJldHVybiAoCiAgICA8bmF2IGNsYXNzTmFtZT17YHJhaWwke2RyYXdlck9wZW4gPyAnIG9wZW4nIDogJyd9YH0gaWQ9InJhaWwiIGFyaWEtbGFiZWw9IlN1YmplY3RzIj4KICAgICAgPGEKICAgICAgICBocmVmPSIjLyIKICAgICAgICBjbGFzc05hbWU9e2B0cmVlLWhvbWUgJHshYWN0aXZlU2lkID8gJ29uJyA6ICcnfWB9CiAgICAgICAgb25DbGljaz17KGUpID0+IGxpbmsoZSwgJyMvJyl9CiAgICAgID4KICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im1vbm8iPuKMgjwvc3Bhbj4KICAgICAgICA8c3Bhbj7gprjgpqwgU3ViamVjdCAoSG9tZSk8L3NwYW4+CiAgICAgIDwvYT4KICAgICAgPGg0PlN1YmplY3RzIOKAlCBDaGFwdGVyIFRyZWU8L2g0PgogICAgICB7U1VCSkVDVFMubWFwKChzKSA9PiB7CiAgICAgICAgY29uc3Qgb3BlbiA9IG9wZW5TdWJqZWN0cy5oYXMocy5pZCk7CiAgICAgICAgcmV0dXJuICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0cmVlLXN1YmoiIGtleT17cy5pZH0+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPXtgdHJlZS1zcm93ICR7YWN0aXZlU2lkID09PSBzLmlkID8gJ2FjdGl2ZScgOiAnJ31gfT4KICAgICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICBjbGFzc05hbWU9InRyZWUtYXJyb3ciCiAgICAgICAgICAgICAgICBhcmlhLWV4cGFuZGVkPXtvcGVufQogICAgICAgICAgICAgICAgYXJpYS1sYWJlbD17YCR7cy5uYW1lfSBjaGFwdGVyIOCmpOCmvuCmsuCmv+CmleCmvmB9CiAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBvblRvZ2dsZVN1YmplY3Qocy5pZCl9CiAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAge29wZW4gPyAn4oyEJyA6ICfigLonfQogICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgIDxhCiAgICAgICAgICAgICAgICBjbGFzc05hbWU9InRyZWUtc25hbWUiCiAgICAgICAgICAgICAgICBocmVmPXtgIy9zLyR7cy5pZH1gfQogICAgICAgICAgICAgICAgb25DbGljaz17KGUpID0+IGxpbmsoZSwgYCMvcy8ke3MuaWR9YCl9CiAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJtb25vIj57cy5tb25vfTwvc3Bhbj4KICAgICAgICAgICAgICAgIDxzcGFuPgogICAgICAgICAgICAgICAgICB7cy5uYW1lfQogICAgICAgICAgICAgICAgICA8c21hbGw+e3MuYm59PC9zbWFsbD4KICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICB7b3BlbiAmJiAoCiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRyZWUtY2hhcHMiPgogICAgICAgICAgICAgICAge3MuY2hhcHRlcnMubWFwKChjKSA9PiAoCiAgICAgICAgICAgICAgICAgIDxhCiAgICAgICAgICAgICAgICAgICAga2V5PXtjLmlkfQogICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17YHRyZWUtY2ggJHthY3RpdmVTaWQgPT09IHMuaWQgJiYgYWN0aXZlQ2hpZCA9PT0gYy5pZCA/ICdvbicgOiAnJ31gfQogICAgICAgICAgICAgICAgICAgIGhyZWY9e2AjL3MvJHtzLmlkfS8ke2MuaWR9YH0KICAgICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoZSkgPT4gbGluayhlLCBgIy9zLyR7cy5pZH0vJHtjLmlkfWApfQogICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAge2MudGl0bGV9CiAgICAgICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICApfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgKTsKICAgICAgfSl9CiAgICA8L25hdj4KICApOwp9Cg==
+import { SUBJECTS } from '../data';
+
+// PDF-style expandable tree: subjects expand/collapse, chapters are listed
+// underneath, and tapping a chapter opens it directly.
+export default function Sidebar({
+  activeSid,
+  activeChid,
+  openSubjects,
+  onToggleSubject,
+  onNavigate,
+  drawerOpen,
+}) {
+  const link = (e, href) => {
+    e.preventDefault();
+    onNavigate(href);
+  };
+
+  return (
+    <nav className={`rail${drawerOpen ? ' open' : ''}`} id="rail" aria-label="Subjects">
+      <a
+        href="#/"
+        className={`tree-home ${!activeSid ? 'on' : ''}`}
+        onClick={(e) => link(e, '#/')}
+      >
+        <span className="mono">⌂</span>
+        <span>সব Subject (Home)</span>
+      </a>
+      <h4>Subjects — Chapter Tree</h4>
+      {SUBJECTS.map((s) => {
+        const open = openSubjects.has(s.id);
+        return (
+          <div className="tree-subj" key={s.id}>
+            <div className={`tree-srow ${activeSid === s.id ? 'active' : ''}`}>
+              <button
+                type="button"
+                className="tree-arrow"
+                aria-expanded={open}
+                aria-label={`${s.name} chapter তালিকা`}
+                onClick={() => onToggleSubject(s.id)}
+              >
+                {open ? '⌄' : '›'}
+              </button>
+              <a
+                className="tree-sname"
+                href={`#/s/${s.id}`}
+                onClick={(e) => link(e, `#/s/${s.id}`)}
+              >
+                <span className="mono">{s.mono}</span>
+                <span>
+                  {s.name}
+                  <small>{s.bn}</small>
+                </span>
+              </a>
+            </div>
+            {open && (
+              <div className="tree-chaps">
+                {s.chapters.map((c) => (
+                  <a
+                    key={c.id}
+                    className={`tree-ch ${activeSid === s.id && activeChid === c.id ? 'on' : ''}`}
+                    href={`#/s/${s.id}/${c.id}`}
+                    onClick={(e) => link(e, `#/s/${s.id}/${c.id}`)}
+                  >
+                    {c.title}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </nav>
+  );
+}
