@@ -1,1 +1,3 @@
-bm9kZV9tb2R1bGVzCmRpc3QKKi5sb2NhbAo=
+node_modules
+dist
+*.local
