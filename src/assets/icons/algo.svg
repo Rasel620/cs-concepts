@@ -1,0 +1,9 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="algo-glyph">
+<path id="Vector" d="M11.875 3.125H18.125C18.8154 3.125 19.375 3.68464 19.375 4.375V7.5C19.375 8.19036 18.8154 8.75 18.125 8.75H11.875C11.1846 8.75 10.625 8.19036 10.625 7.5V4.375C10.625 3.68464 11.1846 3.125 11.875 3.125Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#E11D48"/>
+<path id="Vector_2" d="M15 8.75V11.875" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#E11D48"/>
+<path id="Vector_3" d="M15 11.875L19.375 16.25L15 20.625L10.625 16.25L15 11.875Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#E11D48"/>
+<path id="Vector_4" d="M15 20.625V23.75" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#E11D48"/>
+<path id="Vector_5" d="M11.875 23.75H18.125C18.8154 23.75 19.375 24.3096 19.375 25V26.875C19.375 27.5654 18.8154 28.125 18.125 28.125H11.875C11.1846 28.125 10.625 27.5654 10.625 26.875V25C10.625 24.3096 11.1846 23.75 11.875 23.75Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#E11D48"/>
+</g>
+</svg>
