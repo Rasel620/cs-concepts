@@ -1,0 +1,7 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="oop-glyph">
+<path id="Vector" d="M6.25 3.75H16.25C17.6307 3.75 18.75 4.86929 18.75 6.25V16.25C18.75 17.6307 17.6307 18.75 16.25 18.75H6.25C4.86929 18.75 3.75 17.6307 3.75 16.25V6.25C3.75 4.86929 4.86929 3.75 6.25 3.75Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#C026D3"/>
+<path id="Vector_2" d="M13.75 11.25H23.75C25.1307 11.25 26.25 12.3693 26.25 13.75V23.75C26.25 25.1307 25.1307 26.25 23.75 26.25H13.75C12.3693 26.25 11.25 25.1307 11.25 23.75V13.75C11.25 12.3693 12.3693 11.25 13.75 11.25Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#C026D3"/>
+<path id="Vector_3" d="M3.75 8.75H18.75M11.25 16.25H26.25" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#C026D3"/>
+</g>
+</svg>
