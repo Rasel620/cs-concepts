@@ -10,6 +10,7 @@ import sc7 from './chunks/subjects7.json';
 import sc8 from './chunks/subjects8.json';
 import sc9 from './chunks/subjects9.json';
 import sc10 from './chunks/subjects10.json';
+import sc11 from './chunks/subjects11.json';
 const cmap = {};
-for (const c of [sc0, sc1, sc2, sc3, sc4, sc5, sc6, sc7, sc8, sc9, sc10]) { for (const k of Object.keys(c)) { cmap[k] = (cmap[k] || []).concat(c[k]); } }
+for (const c of [sc0, sc1, sc2, sc3, sc4, sc5, sc6, sc7, sc8, sc9, sc10, sc11]) { for (const k of Object.keys(c)) { cmap[k] = (cmap[k] || []).concat(c[k]); } }
 export default meta.map(m => ({...m, chapters: cmap[m.id] || []}));
