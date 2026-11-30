@@ -1,1 +1,94 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYsIHVzZVN0YXRlIH0gZnJvbSAncmVhY3QnOwppbXBvcnQgeyBzZWFyY2hJbmRleCB9IGZyb20gJy4uL3NlYXJjaEluZGV4JzsKCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIFRvcEJhcih7IG9uTWVudSwgb25OYXZpZ2F0ZSB9KSB7CiAgY29uc3QgW3F1ZXJ5LCBzZXRRdWVyeV0gPSB1c2VTdGF0ZSgnJyk7CiAgY29uc3QgW29wZW4sIHNldE9wZW5dID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IHdyYXBSZWYgPSB1c2VSZWYobnVsbCk7CgogIGNvbnN0IGhpdHMgPSBvcGVuID8gc2VhcmNoSW5kZXgocXVlcnkpIDogbnVsbDsKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGNvbnN0IG9uRG9jQ2xpY2sgPSAoZSkgPT4gewogICAgICBpZiAod3JhcFJlZi5jdXJyZW50ICYmICF3cmFwUmVmLmN1cnJlbnQuY29udGFpbnMoZS50YXJnZXQpKSBzZXRPcGVuKGZhbHNlKTsKICAgIH07CiAgICBkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIG9uRG9jQ2xpY2spOwogICAgcmV0dXJuICgpID0+IGRvY3VtZW50LnJlbW92ZUV2ZW50TGlzdGVuZXIoJ2NsaWNrJywgb25Eb2NDbGljayk7CiAgfSwgW10pOwoKICBjb25zdCBnbyA9IChlLCBocmVmKSA9PiB7CiAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICBzZXRPcGVuKGZhbHNlKTsKICAgIHNldFF1ZXJ5KCcnKTsKICAgIG9uTmF2aWdhdGUoaHJlZik7CiAgfTsKCiAgcmV0dXJuICgKICAgIDxkaXYgY2xhc3NOYW1lPSJ0b3BiYXIiPgogICAgICA8ZGl2IGNsYXNzTmFtZT0idG9wYmFyLWluIj4KICAgICAgICA8YnV0dG9uCiAgICAgICAgICBpZD0ibWVudUJ0biIKICAgICAgICAgIGNsYXNzTmFtZT0ibWVudS1idG4iCiAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICBhcmlhLWxhYmVsPSJTdWJqZWN0IOCmkyBDaGFwdGVyLeCmj+CmsCDgpqTgpr7gprLgpr/gppXgpr4g4KaW4KeB4Kay4KeB4KaoIgogICAgICAgICAgb25DbGljaz17b25NZW51fQogICAgICAgID4KICAgICAgICAgIOKYsAogICAgICAgIDwvYnV0dG9uPgogICAgICAgIDxhCiAgICAgICAgICBjbGFzc05hbWU9ImJyYW5kIgogICAgICAgICAgaHJlZj0iIy8iCiAgICAgICAgICBvbkNsaWNrPXsoZSkgPT4gewogICAgICAgICAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICAgICAgICAgIG9uTmF2aWdhdGUoJyMvJyk7CiAgICAgICAgICB9fQogICAgICAgID4KICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iYnJhbmQtbWFyayI+Q1M8L3NwYW4+CiAgICAgICAgICA8c3Bhbj4KICAgICAgICAgICAgPGI+Q1MgQ29uY2VwdHM8L2I+CiAgICAgICAgICAgIDxzcGFuPkFzc2lzdGFudCBQcm9ncmFtbWVyIMK3IEpvYiBQcmVwYXJhdGlvbjwvc3Bhbj4KICAgICAgICAgIDwvc3Bhbj4KICAgICAgICA8L2E+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InNlYXJjaCIgcmVmPXt3cmFwUmVmfT4KICAgICAgICAgIDxzdmcKICAgICAgICAgICAgd2lkdGg9IjE3IgogICAgICAgICAgICBoZWlnaHQ9IjE3IgogICAgICAgICAgICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgICAgICAgICAgIGZpbGw9Im5vbmUiCiAgICAgICAgICAgIHN0cm9rZT0iY3VycmVudENvbG9yIgogICAgICAgICAgICBzdHJva2VXaWR0aD0iMi40IgogICAgICAgICAgPgogICAgICAgICAgICA8Y2lyY2xlIGN4PSIxMSIgY3k9IjExIiByPSI3IiAvPgogICAgICAgICAgICA8cGF0aCBkPSJNMjEgMjFsLTQuMy00LjMiIC8+CiAgICAgICAgICA8L3N2Zz4KICAgICAgICAgIDxpbnB1dAogICAgICAgICAgICBpZD0ic2VhcmNoSW5wdXQiCiAgICAgICAgICAgIHR5cGU9InNlYXJjaCIKICAgICAgICAgICAgcGxhY2Vob2xkZXI9IkNvbmNlcHQg4KaW4KeB4KaB4Kac4KeB4KaoIOKAlCDgpq/gp4fgpq7gpqg6IGRlYWRsb2NrLCBBQ0lELCBSQUcsIEJTVOKApiIKICAgICAgICAgICAgYXV0b0NvbXBsZXRlPSJvZmYiCiAgICAgICAgICAgIHZhbHVlPXtxdWVyeX0KICAgICAgICAgICAgb25DaGFuZ2U9eyhlKSA9PiB7CiAgICAgICAgICAgICAgc2V0UXVlcnkoZS50YXJnZXQudmFsdWUpOwogICAgICAgICAgICAgIHNldE9wZW4odHJ1ZSk7CiAgICAgICAgICAgIH19CiAgICAgICAgICAvPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9e2BzZWFyY2gtcmVzdWx0cyR7b3BlbiAmJiBoaXRzID8gJyBvcGVuJyA6ICcnfWB9IGlkPSJzZWFyY2hSZXN1bHRzIj4KICAgICAgICAgICAge2hpdHMgJiYKICAgICAgICAgICAgICAoaGl0cy5sZW5ndGggPyAoCiAgICAgICAgICAgICAgICBoaXRzLm1hcCgoaSwgaykgPT4gKAogICAgICAgICAgICAgICAgICA8YSBrZXk9e2t9IGhyZWY9e2AjL3MvJHtpLnN9LyR7aS5jaH1gfSBvbkNsaWNrPXsoZSkgPT4gZ28oZSwgYCMvcy8ke2kuc30vJHtpLmNofWApfT4KICAgICAgICAgICAgICAgICAgICA8Yj57aS50fTwvYj4KICAgICAgICAgICAgICAgICAgICA8c21hbGw+CiAgICAgICAgICAgICAgICAgICAgICB7aS5zdWJqfSDCtyB7aS5jaGFwfQogICAgICAgICAgICAgICAgICAgIDwvc21hbGw+CiAgICAgICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgICAgICkpCiAgICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICAgIDxhPuCmleCmv+Cmm+CngSDgpqrgpr7gppPgpq/gprzgpr4g4Kav4Ka+4Kav4Ka84Kao4Ka/IOKAlCDgpoXgpqjgp43gpq8g4Ka24Kas4KeN4Kam4KeHIOCmmuCnh+Cmt+CnjeCmn+CmviDgppXgprDgp4Hgpqg8L2E+CiAgICAgICAgICAgICAgKSl9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICApOwp9Cg==
+import { useEffect, useRef, useState } from 'react';
+import { searchIndex } from '../searchIndex';
+
+export default function TopBar({ onMenu, onNavigate }) {
+  const [query, setQuery] = useState('');
+  const [open, setOpen] = useState(false);
+  const wrapRef = useRef(null);
+
+  const hits = open ? searchIndex(query) : null;
+
+  useEffect(() => {
+    const onDocClick = (e) => {
+      if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpen(false);
+    };
+    document.addEventListener('click', onDocClick);
+    return () => document.removeEventListener('click', onDocClick);
+  }, []);
+
+  const go = (e, href) => {
+    e.preventDefault();
+    setOpen(false);
+    setQuery('');
+    onNavigate(href);
+  };
+
+  return (
+    <div className="topbar">
+      <div className="topbar-in">
+        <button
+          id="menuBtn"
+          className="menu-btn"
+          type="button"
+          aria-label="Subject ও Chapter-এর তালিকা খুলুন"
+          onClick={onMenu}
+        >
+          ☰
+        </button>
+        <a
+          className="brand"
+          href="#/"
+          onClick={(e) => {
+            e.preventDefault();
+            onNavigate('#/');
+          }}
+        >
+          <span className="brand-mark">CS</span>
+          <span>
+            <b>CS Concepts</b>
+            <span>Assistant Programmer · Job Preparation</span>
+          </span>
+        </a>
+        <div className="search" ref={wrapRef}>
+          <svg
+            width="17"
+            height="17"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.4"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="M21 21l-4.3-4.3" />
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Concept খুঁজুন — যেমন: deadlock, ACID, RAG, BST…"
+            autoComplete="off"
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setOpen(true);
+            }}
+          />
+          <div className={`search-results${open && hits ? ' open' : ''}`} id="searchResults">
+            {hits &&
+              (hits.length ? (
+                hits.map((i, k) => (
+                  <a key={k} href={`#/s/${i.s}/${i.ch}`} onClick={(e) => go(e, `#/s/${i.s}/${i.ch}`)}>
+                    <b>{i.t}</b>
+                    <small>
+                      {i.subj} · {i.chap}
+                    </small>
+                  </a>
+                ))
+              ) : (
+                <a>কিছু পাওয়া যায়নি — অন্য শব্দে চেষ্টা করুন</a>
+              ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
