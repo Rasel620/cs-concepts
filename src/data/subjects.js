@@ -1,0 +1,13 @@
+import meta from './subjectsMeta.js';
+import sc0 from './chunks/subjects0.json';
+import sc1 from './chunks/subjects1.json';
+import sc2 from './chunks/subjects2.json';
+import sc3 from './chunks/subjects3.json';
+import sc4 from './chunks/subjects4.json';
+import sc5 from './chunks/subjects5.json';
+import sc6 from './chunks/subjects6.json';
+import sc7 from './chunks/subjects7.json';
+import sc8 from './chunks/subjects8.json';
+const cmap = {};
+for (const c of [sc0, sc1, sc2, sc3, sc4, sc5, sc6, sc7, sc8]) { for (const k of Object.keys(c)) { cmap[k] = (cmap[k] || []).concat(c[k]); } }
+export default meta.map(m => ({...m, chapters: cmap[m.id] || []}));
