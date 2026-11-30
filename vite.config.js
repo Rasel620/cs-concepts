@@ -1,1 +1,9 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSc7CmltcG9ydCByZWFjdCBmcm9tICdAdml0ZWpzL3BsdWdpbi1yZWFjdCc7CgovLyBHaXRIdWIgUGFnZXMgc2VydmVzIHRoaXMgcHJvamVjdCBzaXRlIHVuZGVyIC9jcy1jb25jZXB0cy8sIHNvIHByb2R1Y3Rpb24KLy8gYnVpbGRzIHVzZSB0aGF0IGJhc2U7IHRoZSBkZXYgc2VydmVyIGtlZXBzIHRoZSByb290IGJhc2UuCmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZygoeyBjb21tYW5kIH0pID0+ICh7CiAgYmFzZTogY29tbWFuZCA9PT0gJ2J1aWxkJyA/ICcvY3MtY29uY2VwdHMvJyA6ICcvJywKICBwbHVnaW5zOiBbcmVhY3QoKV0sCn0pKTsK
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+// GitHub Pages serves this project site under /cs-concepts/, so production
+// builds use that base; the dev server keeps the root base.
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? '/cs-concepts/' : '/',
+  plugins: [react()],
+}));
