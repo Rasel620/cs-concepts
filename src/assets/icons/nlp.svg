@@ -1,0 +1,16 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="nlp-glyph" clip-path="url(#clip0_0_55)">
+<path id="Vector" d="M6.875 5H15C17.0711 5 18.75 6.67893 18.75 8.75V11.875C18.75 13.9461 17.0711 15.625 15 15.625H6.875C4.80393 15.625 3.125 13.9461 3.125 11.875V8.75C3.125 6.67893 4.80393 5 6.875 5Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#BE185D"/>
+<path id="Vector_2" d="M7.5 15.625L6.75 20L11 15.625" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#BE185D"/>
+<path id="Vector_3" d="M15.625 16.25H23.125C25.1961 16.25 26.875 17.9289 26.875 20V22.5C26.875 24.5711 25.1961 26.25 23.125 26.25H15.625C13.5539 26.25 11.875 24.5711 11.875 22.5V20C11.875 17.9289 13.5539 16.25 15.625 16.25Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#BE185D"/>
+<path id="Vector_4" d="M22.5 26.25L23.25 29.5L19.25 26.25" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#BE185D"/>
+<path id="Vector_5" d="M7.5 11.375C8.12132 11.375 8.625 10.8713 8.625 10.25C8.625 9.62868 8.12132 9.125 7.5 9.125C6.87868 9.125 6.375 9.62868 6.375 10.25C6.375 10.8713 6.87868 11.375 7.5 11.375Z" fill="#BE185D"/>
+<path id="Vector_6" d="M11.25 11.375C11.8713 11.375 12.375 10.8713 12.375 10.25C12.375 9.62868 11.8713 9.125 11.25 9.125C10.6287 9.125 10.125 9.62868 10.125 10.25C10.125 10.8713 10.6287 11.375 11.25 11.375Z" fill="#BE185D"/>
+<path id="Vector_7" d="M15 11.375C15.6213 11.375 16.125 10.8713 16.125 10.25C16.125 9.62868 15.6213 9.125 15 9.125C14.3787 9.125 13.875 9.62868 13.875 10.25C13.875 10.8713 14.3787 11.375 15 11.375Z" fill="#BE185D"/>
+</g>
+<defs>
+<clipPath id="clip0_0_55">
+<rect width="30" height="30" fill="white"/>
+</clipPath>
+</defs>
+</svg>
