@@ -1,4 +1,5 @@
 import { SUBJECTS } from '../data';
+import SubjectIcon from './SubjectIcon';
 
 // PDF-style expandable tree: subjects expand/collapse, chapters are listed
 // underneath, and tapping a chapter opens it directly.
@@ -45,7 +46,7 @@ export default function Sidebar({
                 href={`#/s/${s.id}`}
                 onClick={(e) => link(e, `#/s/${s.id}`)}
               >
-                <span className="mono">{s.mono}</span>
+                <SubjectIcon id={s.id} />
                 <span>
                   {s.name}
                   <small>{s.bn}</small>
