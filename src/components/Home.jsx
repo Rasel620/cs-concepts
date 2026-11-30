@@ -1,4 +1,5 @@
 import { SUBJECTS, chapCount, conceptCount } from '../data';
+import SubjectIcon from './SubjectIcon';
 
 export default function Home({ onNavigate }) {
   return (
@@ -33,7 +34,7 @@ export default function Home({ onNavigate }) {
               onNavigate(`#/s/${s.id}`);
             }}
           >
-            <span className="mono">{s.mono}</span>
+            <SubjectIcon id={s.id} />
             <h3>{s.name}</h3>
             <p>{s.desc}</p>
             <span className="meta">
