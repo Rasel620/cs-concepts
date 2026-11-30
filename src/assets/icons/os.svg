@@ -1,0 +1,8 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="os-glyph">
+<path id="Vector" d="M6.25 5H23.75C25.1307 5 26.25 6.11929 26.25 7.5V22.5C26.25 23.8807 25.1307 25 23.75 25H6.25C4.86929 25 3.75 23.8807 3.75 22.5V7.5C3.75 6.11929 4.86929 5 6.25 5Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#6366F1"/>
+<path id="Vector_2" d="M3.75 10.625H26.25" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#6366F1"/>
+<path id="Vector_3" d="M17.875 17.875C17.875 19.4628 16.5878 20.75 15 20.75C13.4122 20.75 12.125 19.4628 12.125 17.875C12.125 16.2872 13.4122 15 15 15C16.5878 15 17.875 16.2872 17.875 17.875Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#6366F1"/>
+<path id="Vector_4" d="M15 13.125V15M15 20.75V22.625M10.25 17.875H12.125M17.875 17.875H19.75" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#6366F1"/>
+</g>
+</svg>
