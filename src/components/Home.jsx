@@ -1,1 +1,59 @@
-aW1wb3J0IHsgU1VCSkVDVFMsIGNoYXBDb3VudCwgY29uY2VwdENvdW50IH0gZnJvbSAnLi4vZGF0YSc7CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBIb21lKHsgb25OYXZpZ2F0ZSB9KSB7CiAgcmV0dXJuICgKICAgIDw+CiAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0iaGVybyI+CiAgICAgICAgPGgxPgogICAgICAgICAgQXNzaXN0YW50IFByb2dyYW1tZXIg4Kaa4Ka+4KaV4Kaw4Ka/4KawIOCmquCnjeCmsOCmuOCnjeCmpOCngeCmpOCmvyDigJQ8YnIgLz4KICAgICAgICAgIENvcmUgQ1MgQ29uY2VwdHMsIOCmrOCmv+CmuOCnjeCmpOCmvuCmsOCmv+CmpCDgpqzgpr7gpoLgprLgpr7gpq/gprwKICAgICAgICA8L2gxPgogICAgICAgIDxwPgogICAgICAgICAg4Kaq4KeN4Kaw4Kak4Ka/4Kaf4Ka/IHN1YmplY3Qt4KaP4KawIOCmhuCmsuCmvuCmpuCmviBwYWdlLCDgpqrgp43gprDgpqTgpr/gpp/gpr8gY2hhcHRlci3gpo/gprAg4Kat4KeH4Kak4Kaw4KeHIHN1Yi1jb25jZXB0IOCml+CngeCmsuCniyBFbmdsaXNoCiAgICAgICAgICBkZWZpbml0aW9uIOCmpuCmv+Cmr+CmvOCnhyDgprbgp4HgprDgp4Eg4Ka54Kav4Ka84KeHIOCmrOCmv+CmuOCnjeCmpOCmvuCmsOCmv+CmpCBCYW5nbGEg4Kas4KeN4Kav4Ka+4KaW4KeN4Kav4Ka+LCDgpqzgpr7gprjgp43gpqTgpqwg4KaJ4Kam4Ka+4Ka54Kaw4KajLCDgpqTgp4HgprLgpqjgpr4t4Kaf4KeH4Kas4Ka/4KayLCBkaWFncmFtIOCmkwogICAgICAgICAgZmlndXJlIOCmpuCmv+Cmr+CmvOCnhyDgprjgpr7gppzgpr7gpqjgp4sg4oCUIOCmr+CmvuCmpOCnhyDgpqrgpqHgprzgprLgp4fgpocgY29uY2VwdCDgpqrgprDgpr/gprfgp43gppXgpr7gprAg4Ka54Kav4Ka8LCDgprbgp4Hgpqfgp4Eg4Kau4KeB4KaW4Ka44KeN4KalIOCmqOCmr+CmvOClpAogICAgICAgIDwvcD4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icWxpbmUiPgogICAgICAgICAg4Kaq4KeN4Kaw4Kak4Ka/4Kaf4Ka/IGNoYXB0ZXIt4KaP4KawIGNvbmNlcHQg4KaG4Kay4KeL4Kaa4Kao4Ka+4KawIOCmtuCnh+Cmt+CnhyDgpobgppvgp4cg4Kan4Ka+4Kaw4Ka+4Kas4Ka+4Ka54Ka/4KaV4Kat4Ka+4Kas4KeHIOCmqOCmruCnjeCmrOCmsCDgpqbgp4fgppPgpq/gprzgpr57JyAnfQogICAgICAgICAgPGI+U2FtcGxlIFF1ZXN0aW9uIDEsIDIsIDMg4oCmPC9iPiDigJQg4Kaq4KeN4Kaw4Kak4Ka/4Kaf4Ka/4KawIOCmoOCmv+CmlSDgpqjgpr/gpprgp4cg4Kaq4KeC4Kaw4KeN4KajIOCmuOCmruCmvuCmp+CmvuCmqCwgZmlndXJlLCB0YWJsZSDgpobgprAg4Kan4Ka+4Kaq4KeHCiAgICAgICAgICDgpqfgpr7gpqrgp4cg4Ka54Ka/4Ka44Ka+4Kas4Ka44Ka54KWkIEJTVCwgU2VydmVyIENhcGFjaXR5IOCmkyBDYWNoZSBFTUFULeCmj+CmsCDgpq7gpqTgp4sg4Ka54Ka/4Ka44Ka+4Kas4KeH4KawIOCmquCnjeCmsOCmtuCnjeCmqOCml+CngeCmsuCni+CmsCB3b3JrZWQKICAgICAgICAgIHNvbHV0aW9uLeCmkyDgprjgp4fgppbgpr7gpqjgp4fgpocg4Kaq4Ka+4Kas4KeH4Kao4KWkIOCmrOCmvuCmriDgpqrgpr7gprbgp4fgprAgPGI+Q2hhcHRlciBUcmVlPC9iPiAo4Kau4KeL4Kas4Ka+4KaH4Kay4KeHIOKYsCBtZW51KSDgpqXgp4fgppXgp4cg4Kav4KeH4KaV4KeL4Kao4KeLCiAgICAgICAgICBzdWJqZWN0IOCmluCngeCmsuCnhyDgpqTgpr7gprAg4Ka44KasIGNoYXB0ZXIg4Kam4KeH4KaW4KeHIOCmuOCmsOCmvuCmuOCmsOCmvyDgprjgp4fgpocgY2hhcHRlci3gpo8g4Kav4Ka+4KaT4Kav4Ka84Ka+IOCmr+CmvuCmr+CmvCwg4KaG4KawIOCmieCmquCmsOCnh+CmsCBzZWFyY2gg4Kam4Ka/4Kav4Ka84KeHCiAgICAgICAgICDgpq/gp4fgppXgp4vgpqjgp4sgY29uY2VwdCDgpqzgpr4g4Kaq4KeN4Kaw4Ka24KeN4Kao4KeH4KawIOCmsuCnh+CmluCmviDgppbgp4HgpoHgppzgprLgp4fgpocg4Ka44KaC4Ka24KeN4Kay4Ka/4Ka34KeN4KafIGNoYXB0ZXIg4KaW4KeB4Kay4Kas4KeH4KWkCiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KICAgICAgPGRpdiBjbGFzc05hbWU9ImNhcmRzIj4KICAgICAgICB7U1VCSkVDVFMubWFwKChzKSA9PiAoCiAgICAgICAgICA8YQogICAgICAgICAgICBjbGFzc05hbWU9ImNhcmQiCiAgICAgICAgICAgIGhyZWY9e2AjL3MvJHtzLmlkfWB9CiAgICAgICAgICAgIGtleT17cy5pZH0KICAgICAgICAgICAgb25DbGljaz17KGUpID0+IHsKICAgICAgICAgICAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICAgICAgICAgICAgb25OYXZpZ2F0ZShgIy9zLyR7cy5pZH1gKTsKICAgICAgICAgICAgfX0KICAgICAgICAgID4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJtb25vIj57cy5tb25vfTwvc3Bhbj4KICAgICAgICAgICAgPGgzPntzLm5hbWV9PC9oMz4KICAgICAgICAgICAgPHA+e3MuZGVzY308L3A+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibWV0YSI+CiAgICAgICAgICAgICAgPHNwYW4+CiAgICAgICAgICAgICAgICA8Yj57Y2hhcENvdW50KHMpfTwvYj4gY2hhcHRlcnMKICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgPHNwYW4+CiAgICAgICAgICAgICAgICA8Yj57Y29uY2VwdENvdW50KHMpfTwvYj4gY29uY2VwdHMKICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgIDwvYT4KICAgICAgICApKX0KICAgICAgPC9kaXY+CiAgICAgIDxoMiBjbGFzc05hbWU9InNlYy1oZWFkIj7gppXgp4Dgpq3gpr7gpqzgp4cg4Kaq4Kah4Ka84Kas4KeH4KaoPC9oMj4KICAgICAgPHAgY2xhc3NOYW1lPSJzZWMtc3ViIiBzdHlsZT17eyBtYXhXaWR0aDogJzcwY2gnIH19PgogICAgICAgIOCmquCnjeCmsOCmpeCmruCnhyDgpq/gp4fgppXgp4vgpqjgp4sgc3ViamVjdCDgppbgp4HgprLgp4cgY2hhcHRlciDgpoXgpqjgp4Hgpq/gpr7gpq/gprzgp4Ag4Kaq4Kah4Ka84KeB4Kao4KWkIOCmquCnjeCmsOCmpOCmv+Cmn+CmvyBjaGFwdGVyLeCmj+CmsCDgprbgp4fgprfgp4cg4KaG4Kab4KeHIOCmqOCmruCnjeCmrOCmsCDgpqbgp4fgppPgpq/gprzgpr57JyAnfQogICAgICAgIDxiPlNhbXBsZSBRdWVzdGlvbjwvYj4g4KaTIOCmpOCmvuCmpuCnh+CmsCDgpqrgp4LgprDgp43gpqMg4KaJ4Kak4KeN4Kak4KawIOKAlCDgpqrgprDgp4DgppXgp43gprfgpr7gprAg4KaG4KaX4KeHIOCmtuCngeCmp+CngSDgppPgpocg4KaF4KaC4Ka24KaX4KeB4Kay4KeLIOCmhuCmsCDgpqrgp43gprDgpqTgpr/gpp/gpr8KICAgICAgICBjb25jZXB0LeCmj+CmsCDgprbgp4fgprfgp4cgPGI+Sm9iIEV4YW0gRm9jdXM8L2I+IOCmrOCmvuCmleCnjeCmuOCml+CngeCmsuCniyByZXZpc2lvbiDgpqbgpr/gprLgp4fgpocg4Kaq4KeN4Kaw4Ka44KeN4Kak4KeB4Kak4Ka/IOCmuOCmruCnjeCmquCnguCmsOCnjeCmoyDgprngpqzgp4fgpaQg4KaJ4Kaq4Kaw4KeH4KawCiAgICAgICAgc2VhcmNoIOCmpuCmv+Cmr+CmvOCnhyDgpq/gp4fgppXgp4vgpqjgp4sgY29uY2VwdCDgpqzgpr4g4Kaq4KeN4Kaw4Ka24KeN4KaoIOCmuOCmsOCmvuCmuOCmsOCmvyDgppbgp4HgpoHgppzgpqTgp4cg4Kaq4Ka+4Kaw4Kas4KeH4Kao4KWkCiAgICAgIDwvcD4KICAgIDwvPgogICk7Cn0K
+import { SUBJECTS, chapCount, conceptCount } from '../data';
+
+export default function Home({ onNavigate }) {
+  return (
+    <>
+      <section className="hero">
+        <h1>
+          Assistant Programmer চাকরির প্রস্তুতি —<br />
+          Core CS Concepts, বিস্তারিত বাংলায়
+        </h1>
+        <p>
+          প্রতিটি subject-এর আলাদা page, প্রতিটি chapter-এর ভেতরে sub-concept গুলো English
+          definition দিয়ে শুরু হয়ে বিস্তারিত Bangla ব্যাখ্যা, বাস্তব উদাহরণ, তুলনা-টেবিল, diagram ও
+          figure দিয়ে সাজানো — যাতে পড়লেই concept পরিষ্কার হয়, শুধু মুখস্থ নয়।
+        </p>
+        <div className="qline">
+          প্রতিটি chapter-এর concept আলোচনার শেষে আছে ধারাবাহিকভাবে নম্বর দেওয়া{' '}
+          <b>Sample Question 1, 2, 3 …</b> — প্রতিটির ঠিক নিচে পূর্ণ সমাধান, figure, table আর ধাপে
+          ধাপে হিসাবসহ। BST, Server Capacity ও Cache EMAT-এর মতো হিসাবের প্রশ্নগুলোর worked
+          solution-ও সেখানেই পাবেন। বাম পাশের <b>Chapter Tree</b> (মোবাইলে ☰ menu) থেকে যেকোনো
+          subject খুলে তার সব chapter দেখে সরাসরি সেই chapter-এ যাওয়া যায়, আর উপরের search দিয়ে
+          যেকোনো concept বা প্রশ্নের লেখা খুঁজলেই সংশ্লিষ্ট chapter খুলবে।
+        </div>
+      </section>
+      <div className="cards">
+        {SUBJECTS.map((s) => (
+          <a
+            className="card"
+            href={`#/s/${s.id}`}
+            key={s.id}
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate(`#/s/${s.id}`);
+            }}
+          >
+            <span className="mono">{s.mono}</span>
+            <h3>{s.name}</h3>
+            <p>{s.desc}</p>
+            <span className="meta">
+              <span>
+                <b>{chapCount(s)}</b> chapters
+              </span>
+              <span>
+                <b>{conceptCount(s)}</b> concepts
+              </span>
+            </span>
+          </a>
+        ))}
+      </div>
+      <h2 className="sec-head">কীভাবে পড়বেন</h2>
+      <p className="sec-sub" style={{ maxWidth: '70ch' }}>
+        প্রথমে যেকোনো subject খুলে chapter অনুযায়ী পড়ুন। প্রতিটি chapter-এর শেষে আছে নম্বর দেওয়া{' '}
+        <b>Sample Question</b> ও তাদের পূর্ণ উত্তর — পরীক্ষার আগে শুধু ওই অংশগুলো আর প্রতিটি
+        concept-এর শেষে <b>Job Exam Focus</b> বাক্সগুলো revision দিলেই প্রস্তুতি সম্পূর্ণ হবে। উপরের
+        search দিয়ে যেকোনো concept বা প্রশ্ন সরাসরি খুঁজতে পারবেন।
+      </p>
+    </>
+  );
+}
