@@ -1,0 +1,7 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="arch-glyph">
+<path id="Vector" d="M11.25 8.75H18.75C20.1307 8.75 21.25 9.86929 21.25 11.25V18.75C21.25 20.1307 20.1307 21.25 18.75 21.25H11.25C9.86929 21.25 8.75 20.1307 8.75 18.75V11.25C8.75 9.86929 9.86929 8.75 11.25 8.75Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#0891B2"/>
+<path id="Vector_2" d="M14 13H16C16.5523 13 17 13.4477 17 14V16C17 16.5523 16.5523 17 16 17H14C13.4477 17 13 16.5523 13 16V14C13 13.4477 13.4477 13 14 13Z" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#0891B2"/>
+<path id="Vector_3" d="M11.875 8.75V5M18.125 8.75V5M11.875 25V21.25M18.125 25V21.25M8.75 11.875H5M8.75 18.125H5M25 11.875H21.25M25 18.125H21.25" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" stroke="#0891B2"/>
+</g>
+</svg>
