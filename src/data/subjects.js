@@ -14,6 +14,8 @@ import sc11 from './chunks/subjects11.json';
 import sc12 from './chunks/subjects12.json';
 import sc13 from './chunks/subjects13.json';
 import sc14 from './chunks/subjects14.json';
+import sc15 from './chunks/subjects15.json';
+import sc16 from './chunks/subjects16.json';
 const cmap = {};
-for (const c of [sc0, sc1, sc2, sc3, sc4, sc5, sc6, sc7, sc8, sc9, sc10, sc11, sc12, sc13, sc14]) { for (const k of Object.keys(c)) { cmap[k] = (cmap[k] || []).concat(c[k]); } }
+for (const c of [sc0, sc1, sc2, sc3, sc4, sc5, sc6, sc7, sc8, sc9, sc10, sc11, sc12, sc13, sc14, sc15, sc16]) { for (const k of Object.keys(c)) { cmap[k] = (cmap[k] || []).concat(c[k]); } }
 export default meta.map(m => ({...m, chapters: cmap[m.id] || []}));
