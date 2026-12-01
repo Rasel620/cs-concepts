@@ -4,4 +4,5 @@ import qc2 from './chunks/qa2.json';
 import qc3 from './chunks/qa3.json';
 import qc4 from './chunks/qa4.json';
 import qc5 from './chunks/qa5.json';
-export default Object.assign({}, qc0, qc1, qc2, qc3, qc4, qc5);
+import qc6 from './chunks/qa6.json';
+export default Object.assign({}, qc0, qc1, qc2, qc3, qc4, qc5, qc6);
