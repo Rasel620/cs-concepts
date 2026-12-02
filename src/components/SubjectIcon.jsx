@@ -19,6 +19,7 @@ import nlp from '../assets/icons/nlp.svg';
 import llm from '../assets/icons/llm.svg';
 import sys from '../assets/icons/sys.svg';
 import cloud from '../assets/icons/cloud.svg';
+import bank from '../assets/icons/bank.svg';
 
 export const SUBJECT_COLORS = {
   os: '#6366f1',
@@ -38,6 +39,7 @@ export const SUBJECT_COLORS = {
   llm: '#ca8a04',
   sys: '#64748b',
   cloud: '#0369a1',
+  bank: '#0d9488',
 };
 
 const ICONS = {
@@ -58,6 +60,7 @@ const ICONS = {
   llm,
   sys,
   cloud,
+  bank,
 };
 
 export default function SubjectIcon({ id }) {
