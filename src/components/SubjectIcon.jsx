@@ -22,6 +22,7 @@ import cloud from '../assets/icons/cloud.svg';
 import bank from '../assets/icons/bank.svg';
 import clang from '../assets/icons/clang.svg';
 import web from '../assets/icons/web.svg';
+import tel from '../assets/icons/tel.svg';
 
 export const SUBJECT_COLORS = {
   os: '#6366f1',
@@ -44,6 +45,7 @@ export const SUBJECT_COLORS = {
   bank: '#0d9488',
   clang: '#00599c',
   web: '#795548',
+  tel: '#15803d',
 };
 
 const ICONS = {
@@ -67,6 +69,7 @@ const ICONS = {
   bank,
   clang,
   web,
+  tel,
 };
 
 export default function SubjectIcon({ id }) {
