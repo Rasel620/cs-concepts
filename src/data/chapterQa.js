@@ -11,5 +11,6 @@ import qc9 from './chunks/qa9.json';
 import qc10 from './chunks/qa10.json';
 import qc11 from './chunks/qa11.json';
 import qc12 from './chunks/qa12.json';
+import qc13 from './chunks/qa13.json';
 
-export default Object.assign({}, qc0, qc1, qc2, qc3, qc4, qc5, qc6, qc7, qc8, qc9, qc10, qc11, qc12);
+export default Object.assign({}, qc0, qc1, qc2, qc3, qc4, qc5, qc6, qc7, qc8, qc9, qc10, qc11, qc12, qc13);
