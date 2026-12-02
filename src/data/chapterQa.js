@@ -6,5 +6,6 @@ import qc4 from './chunks/qa4.json';
 import qc5 from './chunks/qa5.json';
 import qc6 from './chunks/qa6.json';
 import qc7 from './chunks/qa7.json';
+import qc8 from './chunks/qa8.json';
 
-export default Object.assign({}, qc0, qc1, qc2, qc3, qc4, qc5, qc6, qc7);
+export default Object.assign({}, qc0, qc1, qc2, qc3, qc4, qc5, qc6, qc7, qc8);
