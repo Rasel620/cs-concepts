@@ -36,7 +36,19 @@ import sc33 from './chunks/subjects33.json';
 import sc34 from './chunks/subjects34.json';
 import sc35 from './chunks/subjects35.json';
 import sc36 from './chunks/subjects36.json';
+import sc37 from './chunks/subjects37.json';
+import sc38 from './chunks/subjects38.json';
+import sc39 from './chunks/subjects39.json';
+import sc40 from './chunks/subjects40.json';
+import sc41 from './chunks/subjects41.json';
+import sc42 from './chunks/subjects42.json';
+import sc43 from './chunks/subjects43.json';
+import sc44 from './chunks/subjects44.json';
+import sc45 from './chunks/subjects45.json';
+import sc46 from './chunks/subjects46.json';
+import sc47 from './chunks/subjects47.json';
+import sc48 from './chunks/subjects48.json';
 
 const cmap = {};
-for (const c of [sc0, sc1, sc2, sc3, sc4, sc5, sc6, sc7, sc8, sc9, sc10, sc11, sc12, sc13, sc14, sc15, sc16, sc17, sc18, sc19, sc20, sc21, sc22, sc23, sc24, sc25, sc26, sc27, sc28, sc29, sc30, sc31, sc32, sc33, sc34, sc35, sc36]) { for (const k of Object.keys(c)) { cmap[k] = (cmap[k] || []).concat(c[k]); } }
+for (const c of [sc0, sc1, sc2, sc3, sc4, sc5, sc6, sc7, sc8, sc9, sc10, sc11, sc12, sc13, sc14, sc15, sc16, sc17, sc18, sc19, sc20, sc21, sc22, sc23, sc24, sc25, sc26, sc27, sc28, sc29, sc30, sc31, sc32, sc33, sc34, sc35, sc36, sc37, sc38, sc39, sc40, sc41, sc42, sc43, sc44, sc45, sc46, sc47, sc48]) { for (const k of Object.keys(c)) { cmap[k] = (cmap[k] || []).concat(c[k]); } }
 export default meta.map(m => ({...m, chapters: cmap[m.id] || []}));
